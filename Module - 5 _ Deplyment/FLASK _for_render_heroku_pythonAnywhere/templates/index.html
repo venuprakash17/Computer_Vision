@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cat vs Dog Classifier</title>
+</head>
+<body>
+  <h1>🐱🐶 Cat vs Dog Classifier</h1>
+
+  <form action="/predict" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" accept="image/*" required>
+    <button type="submit">Upload & Predict</button>
+  </form>
+
+  {% if prediction %}
+    <h2>Prediction: {{ prediction }}</h2>
+    <p>Confidence: {{ confidence }}%</p>
+  {% endif %}
+</body>
+</html>
